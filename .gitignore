@@ -3,3 +3,7 @@
 .claude/
 __pycache__/
 *.pyc
+
+# Password manager saved passwords (keep private)
+Day_*/Password_manager_proj/data.txt
+Day_*/Password_manager_proj/data.json
